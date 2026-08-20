@@ -1,0 +1,10 @@
+{
+  "name": "orb",
+  "private": true,
+  "type": "module",
+  "description": "A glyph-rendered 3D orb for the terminal with OpenSimplex glow",
+  "scripts": {
+    "start": "node cli.mjs",
+    "once": "node cli.mjs --once --width 72 --height 28"
+  }
+}
